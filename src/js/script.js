@@ -10,11 +10,6 @@ let tax = subtotal * taxRate;
 // Total calculation
 let total = subtotal + tax;
 
-console.log(`Item: ${itemName}`);
-console.log(`Price: $${itemPrice}`);
-console.log(`Quantity: ${itemQuantity}`);
-console.log(`Subtotal: $${subtotal.toFixed(2)}`);
-console.log(`Tax: $${tax.toFixed(2)}`);
-console.log(`Total: $${total.toFixed(2)}`);
+
 
 console.log(`You are buying ${itemQuantity} ${itemName}(s). Your final total including tax is $${total.toFixed(2)}.`);
